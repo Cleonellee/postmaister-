@@ -1,0 +1,22 @@
+{
+  "name": "postmaister-app",
+  "version": "1.0.0",
+  "main": "login.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "previwe": "vite previwe"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "supabase": "^2.30.4",
+    "vite": "^7.0.4"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.5",
+    "postgres": "^3.4.7"
+  }
+}
